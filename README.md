@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Software is eating the world."*
+> *"Build things that matter."*
 >
-> **- Marc Andreessen**
+> **- Ayush Rawat**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`Git`**
+**`React`**
 
-> Commit often with meaningful messages. Describe the why, not just the what.
+> Keep components small and focused. If a component does more than one thing, split it.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-11-27 05:55 UTC**</sub>
+<sub>Last updated: **2026-11-30 05:17 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
