@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Build things that matter."*
+> *"First, solve the problem. Then, write the code."*
 >
-> **- Ayush Rawat**
+> **- John Johnson**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`React`**
+**`API Design`**
 
-> Keep components small and focused. If a component does more than one thing, split it.
+> Design your API endpoints around resources and actions, not implementation details.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-11-30 05:17 UTC**</sub>
+<sub>Last updated: **2026-12-01 13:11 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
