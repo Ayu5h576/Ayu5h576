@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"First, solve the problem. Then, write the code."*
+> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."*
 >
-> **- John Johnson**
+> **- Martin Fowler**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`API Design`**
+**`Security`**
 
-> Design your API endpoints around resources and actions, not implementation details.
+> Never store secrets in code. Use environment variables and secrets managers at runtime.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-01 13:11 UTC**</sub>
+<sub>Last updated: **2026-12-02 19:18 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
