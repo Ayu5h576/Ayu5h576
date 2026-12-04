@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Programs must be written for people to read, and only incidentally for machines to execute."*
+> *"The best way to predict the future is to invent it."*
 >
-> **- Harold Abelson**
+> **- Alan Kay**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`CSS`**
+**`AI Engineering`**
 
-> Use CSS custom properties for design tokens to maintain visual consistency.
+> When prompting LLMs, specify output schemas explicitly for consistent JSON parsing.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-03 22:56 UTC**</sub>
+<sub>Last updated: **2026-12-04 12:09 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
