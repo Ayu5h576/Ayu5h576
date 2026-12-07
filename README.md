@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"The best way to predict the future is to invent it."*
+> *"The most powerful tool we have as developers is automation."*
 >
-> **- Alan Kay**
+> **- Scott Hanselman**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`AI Engineering`**
+**`Git`**
 
-> When prompting LLMs, specify output schemas explicitly for consistent JSON parsing.
+> Commit often with meaningful messages. Describe the why, not just the what.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-04 12:09 UTC**</sub>
+<sub>Last updated: **2026-12-07 05:20 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
