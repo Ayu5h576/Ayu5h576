@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"The most powerful tool we have as developers is automation."*
+> *"Code is like humor. When you have to explain it, it's bad."*
 >
-> **- Scott Hanselman**
+> **- Cory House**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`Git`**
+**`TypeScript`**
 
-> Commit often with meaningful messages. Describe the why, not just the what.
+> Avoid any. Use unknown instead and narrow the type explicitly — your future self will thank you.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-07 05:20 UTC**</sub>
+<sub>Last updated: **2026-12-08 09:06 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
