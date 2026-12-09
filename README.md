@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Code is like humor. When you have to explain it, it's bad."*
+> *"Talk is cheap. Show me the code."*
 >
-> **- Cory House**
+> **- Linus Torvalds**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`TypeScript`**
+**`Performance`**
 
-> Avoid any. Use unknown instead and narrow the type explicitly — your future self will thank you.
+> Don't optimize prematurely. Profile first, then optimize the actual bottleneck.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-08 09:06 UTC**</sub>
+<sub>Last updated: **2026-12-09 08:41 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
