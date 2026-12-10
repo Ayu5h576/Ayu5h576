@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Talk is cheap. Show me the code."*
+> *"It is not enough to be a good programmer. You must also communicate well."*
 >
-> **- Linus Torvalds**
+> **- Donald Knuth**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`Performance`**
+**`React`**
 
-> Don't optimize prematurely. Profile first, then optimize the actual bottleneck.
+> Keep components small and focused. If a component does more than one thing, split it.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-09 08:41 UTC**</sub>
+<sub>Last updated: **2026-12-10 12:11 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
