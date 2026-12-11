@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"It is not enough to be a good programmer. You must also communicate well."*
+> *"Every great developer you know got there by solving problems they were unqualified to solve until they did it."*
 >
-> **- Donald Knuth**
+> **- Patrick McKenzie**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`React`**
+**`API Design`**
 
-> Keep components small and focused. If a component does more than one thing, split it.
+> Design your API endpoints around resources and actions, not implementation details.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-10 12:11 UTC**</sub>
+<sub>Last updated: **2026-12-11 12:54 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
