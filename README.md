@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Every great developer you know got there by solving problems they were unqualified to solve until they did it."*
+> *"Think twice, code once."*
 >
-> **- Patrick McKenzie**
+> **- Unknown**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`API Design`**
+**`AI Engineering`**
 
-> Design your API endpoints around resources and actions, not implementation details.
+> When prompting LLMs, specify output schemas explicitly for consistent JSON parsing.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-11 12:54 UTC**</sub>
+<sub>Last updated: **2026-12-14 11:40 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
