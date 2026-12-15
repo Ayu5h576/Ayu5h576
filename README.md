@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Think twice, code once."*
+> *"Build things that matter."*
 >
-> **- Unknown**
+> **- Ayush Rawat**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`AI Engineering`**
+**`System Design`**
 
-> When prompting LLMs, specify output schemas explicitly for consistent JSON parsing.
+> Design for failure. Assume external services will fail and implement graceful degradation.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-14 11:40 UTC**</sub>
+<sub>Last updated: **2026-12-15 17:43 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
