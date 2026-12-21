@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."*
+> *"Make it work, make it right, make it fast."*
 >
-> **- Martin Fowler**
+> **- Kent Beck**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`Git`**
+**`API Design`**
 
-> Commit often with meaningful messages. Describe the why, not just the what.
+> Design your API endpoints around resources and actions, not implementation details.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-17 03:58 UTC**</sub>
+<sub>Last updated: **2026-12-21 03:15 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
