@@ -194,9 +194,9 @@ const ayush: Developer = {
 <!-- START_SECTION:quote -->
 <div align="center">
 
-> *"Make it work, make it right, make it fast."*
+> *"The most powerful tool we have as developers is automation."*
 >
-> **- Kent Beck**
+> **- Scott Hanselman**
 
 </div>
 <!-- END_SECTION:quote -->
@@ -206,9 +206,9 @@ const ayush: Developer = {
 ### Daily Tip
 
 <!-- START_SECTION:tip -->
-**`API Design`**
+**`Security`**
 
-> Design your API endpoints around resources and actions, not implementation details.
+> Never store secrets in code. Use environment variables and secrets managers at runtime.
 <!-- END_SECTION:tip -->
 
 ---
@@ -224,7 +224,7 @@ const ayush: Developer = {
 <br/><br/>
 
 <!-- START_SECTION:timestamp -->
-<sub>Last updated: **2026-12-21 03:15 UTC**</sub>
+<sub>Last updated: **2026-12-22 04:55 UTC**</sub>
 <!-- END_SECTION:timestamp -->
 
 </div>
